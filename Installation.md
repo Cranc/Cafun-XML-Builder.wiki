@@ -21,9 +21,9 @@ open the terminal and enter:
 
 this will add the Mono Project GPG signing key and the package repository to your system.
 
-after you did this you will need to install the complete package
+after adding the key you will need to install the complete package:
 
 > sudo apt-get install mono-complete
 
-after the installation you can download the cross-platform .exe [here](http://www.mono-project.com/docs/getting-started/install/linux/#debian-ubuntu-and-derivatives) and start he program either by clicking the Cafun-XML-Gen.exe or with the terminal:
+Now you can download the cross-platform .exe [here](http://www.mono-project.com/docs/getting-started/install/linux/#debian-ubuntu-and-derivatives) and start he program either by clicking the Cafun-XML-Gen.exe or with the terminal:
 > mono Cafun-XML-Gen.exe (if you are in the directory where the .exe is located)
