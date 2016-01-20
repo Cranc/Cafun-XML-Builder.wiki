@@ -1,4 +1,4 @@
 Welcome to the Cafun-XML-Builder wiki!
 
-https://github.com/Cranc/Cafun-XML-Builder/wiki/Installation[Installation guide]
-https://github.com/Cranc/Cafun-XML-Builder/wiki/Mono[What is Mono]
+* https://github.com/Cranc/Cafun-XML-Builder/wiki/Installation[Installation guide]
+* https://github.com/Cranc/Cafun-XML-Builder/wiki/Mono[What is Mono]
