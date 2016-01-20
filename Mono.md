@@ -7,4 +7,4 @@
 C-sharp (C#) is a multi-paradigm programming language created by Microsoft with the plan on getting more people to use the [.NET Framework](https://en.wikipedia.org/wiki/.NET_Framework).
 Since the [.NET Framework](https://en.wikipedia.org/wiki/.NET_Framework) is only available for Windows a program that includes the [.NET Framework](https://en.wikipedia.org/wiki/.NET_Framework) only runs on Windows.
 
-[Mono](http://www.mono-project.com/) is a open source .NET Framework which includes nearly all functions the .Net Framework also includes and this makes it possible to run Code that normally needs the .Net Framework on other Operating Systems as well.
+[Mono](http://www.mono-project.com/) is a open source .NET Framework which includes nearly all functions the .Net Framework also includes and this makes it possible to run Code, that normally needs the .Net Framework, on other Operating Systems as well.
