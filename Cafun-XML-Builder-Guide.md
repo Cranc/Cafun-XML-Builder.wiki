@@ -57,3 +57,6 @@ The folder now includes our created Cafun ready Xml file:
 # Deleting
 Deleting a Mutation,Cell or Condition is simply done by clicking on said Mutation,Cell or Condition and clicking the Delete Button under the list containing the item. 
 **Be careful deleting a Cell means deleting all of its mutations and conditions!**
+
+# Changing
+Changing a Mutation,Cell or Condition follows the same steps as Deleting one, but instead it will open the representative window to change information of said object. 
