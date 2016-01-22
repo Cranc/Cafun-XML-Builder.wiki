@@ -53,3 +53,7 @@ After hitting Write the Window will close and the file will be saved in a specia
 
 The folder now includes our created Cafun ready Xml file:
 ![](http://s7.postimg.org/9js607ruj/mycafun.jpg)
+
+# Deleting
+Deleting a Mutation,Cell or Condition is simply done by clicking on said Mutation,Cell or Condition and clicking the Delete Button under the list containing the item. 
+**Be careful deleting a Cell means deleting all of its mutations and conditions!**
